@@ -1,0 +1,26 @@
+Rahul Gupta
+rahul.gupta@email.com | +91-9123456789
+
+SUMMARY
+Backend software developer with 2 years of experience building scalable web applications.
+Passionate about clean code and RESTful API design.
+
+TECHNICAL SKILLS
+Java | Spring Boot | MySQL | PostgreSQL | REST APIs | Git
+Docker | JavaScript | React | Linux | Agile | Jira
+
+WORK EXPERIENCE
+Software Engineer — WebCorp Technologies (2022–Present)
+• Built and maintained REST APIs using Spring Boot
+• Managed relational databases with MySQL and PostgreSQL
+• Containerized applications with Docker and deployed on Linux servers
+• Worked in Agile scrum teams using Jira for task management
+
+EDUCATION
+B.E. in Information Technology — Pune University, 2022
+
+CERTIFICATIONS
+• Oracle Certified Java Professional
+• AWS Cloud Practitioner
+
+EXPERIENCE: 2 years of experience in backend development

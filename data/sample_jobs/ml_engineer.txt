@@ -1,0 +1,38 @@
+Job Title: Machine Learning Engineer
+Company: TechCorp India Pvt. Ltd.
+Location: Bangalore / Remote
+
+ABOUT THE ROLE
+We are seeking a skilled Machine Learning Engineer to join our AI team. You will
+build, deploy, and maintain ML models that power our core product features.
+
+REQUIRED QUALIFICATIONS
+- 3+ years of experience in machine learning or data science
+- Proficiency in Python and machine learning frameworks
+- Hands-on experience with TensorFlow or PyTorch
+- Strong knowledge of Natural Language Processing (NLP)
+- Experience with text preprocessing, tokenization, and feature extraction
+- Proficiency in data analysis using pandas and numpy
+- SQL and database experience
+- Familiarity with Docker and cloud platforms (AWS or GCP)
+- Version control with Git
+
+PREFERRED QUALIFICATIONS
+- Experience with Scikit-learn, Hugging Face, or BERT
+- Knowledge of deep learning and neural networks
+- Experience with MLOps and model deployment pipelines
+- Spark or big data processing experience
+
+RESPONSIBILITIES
+- Design and implement machine learning models for production
+- Build NLP pipelines for text analysis and classification
+- Perform data analysis, feature extraction, and model evaluation
+- Collaborate with data engineers on ETL pipelines
+- Write clean, well-tested Python code
+- Deploy models using Docker and cloud services
+
+EDUCATION
+Bachelor's degree in Computer Science, Data Science, Engineering, or related field.
+Master's degree preferred.
+
+SALARY: ₹12–20 LPA depending on experience

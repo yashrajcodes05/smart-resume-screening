@@ -1,0 +1,31 @@
+Priya Sharma
+priya.sharma@email.com | +91-9876543210 | LinkedIn: linkedin.com/in/priya-sharma
+
+OBJECTIVE
+Results-driven Machine Learning Engineer with 4 years of experience building
+production-grade ML systems. Strong background in NLP and deep learning.
+
+SKILLS
+Python | TensorFlow | PyTorch | Scikit-learn | Pandas | NumPy | SQL
+Natural Language Processing (NLP) | Deep Learning | Machine Learning
+Docker | AWS | Git | Data Analysis | Text Preprocessing | Feature Extraction
+
+WORK EXPERIENCE
+Senior Machine Learning Engineer — DataTech Solutions (2021–Present)
+• Built end-to-end NLP pipelines for sentiment analysis using BERT and Hugging Face
+• Deployed deep learning models on AWS with Docker containerization
+• Reduced model inference latency by 40% through optimization
+• Collaborated with data engineering team on ETL pipelines with SQL and Spark
+
+Junior ML Engineer — AI Innovations Pvt. Ltd. (2020–2021)
+• Developed text classification models using scikit-learn
+• Performed feature extraction and data analysis on customer datasets
+
+EDUCATION
+B.Tech in Computer Science — BITS Pilani, 2020 | CGPA: 8.9/10
+
+PROJECTS
+• Resume Screening System using NLP and TF-IDF similarity
+• Chatbot using LSTM and attention mechanism
+
+EXPERIENCE: 4 years of experience in machine learning and NLP

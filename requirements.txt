@@ -1,0 +1,23 @@
+# Smart Resume Screening System - Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core (no external dependencies for basic CLI usage) ──
+# The core resume_screener.py uses ONLY Python standard library:
+# re, math, json, collections, typing, os, sys
+
+# ── Optional: Better PDF parsing ──
+pdfminer.six>=20221105       # PDF text extraction (recommended)
+PyPDF2>=3.0.0                # PDF fallback parser
+
+# ── Optional: DOCX parsing ──
+python-docx>=0.8.11          # .docx resume parsing
+
+# ── Optional: Web App ──
+flask>=2.3.0                 # Web interface (run app/web_app.py)
+
+# ── Optional: Enhanced NLP (not required, but improves accuracy) ──
+# nltk>=3.8.1                # Extended stopwords & tokenization
+# spacy>=3.7.0               # Advanced NLP pipeline
+
+# ── Development / Testing ──
+pytest>=7.4.0                # Run: python -m pytest tests/ -v
